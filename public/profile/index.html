@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="查看和管理毛绒日和宠物洗护预约记录。" />
+    <title>个人主页 - 毛绒日和宠物洗护</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/profile.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="nav" aria-label="主导航">
+        <a class="brand" href="/" aria-label="毛绒日和首页">
+          <span class="brand-mark">P</span>
+          <span>毛绒日和宠物洗护</span>
+        </a>
+        <nav class="nav-links">
+          <a href="/#services">洗护项目</a>
+          <a href="/#packages">精选套餐</a>
+          <a href="/#booking">预约到店</a>
+          <a href="/profile/" aria-current="page">个人主页</a>
+        </nav>
+        <a class="btn" href="/#booking" aria-label="新增预约">
+          <span>新增预约</span>
+          <span aria-hidden="true">→</span>
+        </a>
+      </header>
+
+      <main>
+        <section class="profile-hero">
+          <div class="inner profile-hero-inner">
+            <div>
+              <div class="eyebrow">个人主页 · 预约管理</div>
+              <h1>我的预约记录</h1>
+              <p>这里保存当前浏览器提交过的预约。你可以查看服务、日期、联系方式，也可以取消尚未取消的预约。</p>
+            </div>
+            <div class="profile-summary" aria-label="预约统计">
+              <div>
+                <strong id="totalBookings">0</strong>
+                <span>全部预约</span>
+              </div>
+              <div>
+                <strong id="activeBookings">0</strong>
+                <span>待确认</span>
+              </div>
+              <div>
+                <strong id="cancelledBookings">0</strong>
+                <span>已取消</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section alt">
+          <div class="inner">
+            <div class="section-head">
+              <h2>预约列表</h2>
+              <p>取消操作会保留记录，方便你之后核对历史预约。</p>
+            </div>
+            <div class="appointment-list" id="appointmentList"></div>
+            <div class="empty-state" id="emptyState" hidden>
+              <h3>还没有预约记录</h3>
+              <p>回到首页选择服务或套餐，提交后会自动出现在这里。</p>
+              <a class="btn" href="/#booking">去预约</a>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="inner">
+          <span><b>毛绒日和宠物洗护</b> · 温柔洗护，认真交付</span>
+          <span>© 2026 Paw Day Grooming Studio</span>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
